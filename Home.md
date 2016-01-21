@@ -11,3 +11,6 @@ We started developing tpa's (third party applications) for wix and found that we
 1. Sass
 1. Webpack
 
+## Structure 
+1. app - widget 
+1. app-settings - settings
