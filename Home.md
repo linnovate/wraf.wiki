@@ -14,3 +14,6 @@ We started developing tpa's (third party applications) for wix and found that we
 ## Structure 
 1. app - widget 
 1. app-settings - settings
+
+## Wix Subsystems
+1. [Collections](wix/collections)
